@@ -129,3 +129,36 @@ footer{background:#121212;color:var(--muted-dark);padding:56px 0 28px;font-size:
   .hero-frame{aspect-ratio:5/4}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* 31.12.2026: alt sayfalar, WhatsApp, form adımları */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid-3 .tile h3{margin-top:0}
+.more{display:inline-block;margin-top:16px;font-weight:600;font-size:14px;color:var(--gold-deep);text-underline-offset:4px}
+.nav a{white-space:nowrap}
+.subnav{display:none;border-top:1px solid var(--line-dark)}
+.subnav .wrap{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+.subnav .wrap::-webkit-scrollbar{display:none}
+.subnav a{flex:none;font-size:13px;line-height:44px;color:var(--muted-dark);text-decoration:none}
+.subnav a[aria-current]{color:var(--gold)}
+.btn-wa{background:#1f7a4d;color:#fff}
+.btn-wa:hover{background:#186340}
+.btn-soft{background:var(--cream-2);color:var(--ink);min-height:44px}
+.btn-soft:hover{background:var(--line)}
+.contact{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:8px}
+.contact span{display:inline-block;min-width:92px;color:var(--muted);font-size:14px}
+.contact a{font-weight:600;text-underline-offset:4px}
+.form-actions{display:flex;flex-wrap:wrap;gap:12px}
+.form-actions .btn{flex:1 1 200px}
+.form-err{color:#9b2c1c;font-size:14px;font-weight:600}
+.form-after{background:var(--cream);border-radius:10px;padding:16px}
+.form-after p{font-size:14px;margin-bottom:12px}
+form.quote .form-note{margin-top:0}
+[hidden]{display:none!important}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:40;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:999px;background:#1f7a4d;color:#fff;font:600 14px/1 var(--sans);text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.wa-float:hover{background:#186340}
+@media (max-width:1100px){.nav{display:none}.subnav{display:block}html{scroll-padding-top:128px}}
+@media (max-width:980px){.grid-3{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.grid-3{grid-template-columns:1fr}.wa-float{right:16px;bottom:16px}footer{padding-bottom:88px}}
+.grid-2>*,.hero-grid>*{min-width:0}
+form.quote label{min-width:0}
+form.quote input,form.quote select,form.quote textarea{width:100%;min-width:0}
