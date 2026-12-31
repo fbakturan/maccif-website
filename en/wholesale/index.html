@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/b2b.css">
+  <link rel="stylesheet" href="/assets/b2b.css?v=20261231">
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -64,10 +64,10 @@
         <div>
           <p class="eyebrow">Wholesale · Private label · Custom</p>
           <h1>Solid wood boards, <em>made to your spec.</em></h1>
-          <p class="lead">We make cutting boards, end-grain butcher blocks, serving boards and desk accessories from solid wood in Turkey. No MDF, no particleboard, no veneer. Your size, your shape, your logo.</p>
+          <p class="lead">We make cutting boards, end-grain butcher blocks, serving boards, boxes, display pieces and wooden parts for other products from solid wood in Turkey. No MDF, no particleboard, no veneer. Your size, your shape, your logo.</p>
           <div class="actions">
             <a class="btn btn-gold" href="#quote">Request a quote</a>
-            <a class="btn btn-line" href="mailto:info@maccif.com?subject=Wholesale%20enquiry">info@maccif.com</a>
+            <a class="btn btn-wa" href="https://wa.me/905054732655?text=Hello%2C%20I%27m%20writing%20about%20a%20wholesale%20%2F%20custom%20order." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.500l1.300-4.200A8.500 8.500 0 1 1 8 19.400z"/><path d="M9 8.500c0 3.600 2.900 6.500 6.500 6.500l.5-1.800-2.200-1-1 1c-1-.5-1.900-1.400-2.400-2.400l1-1-1-2.300z"/></svg>Message on WhatsApp</a>
           </div>
           <ul class="facts">
             <li><b>Solid wood</b><span>Walnut, oak and more</span></li>
@@ -108,10 +108,10 @@
           <h2>Real wood, any shape.</h2>
           <p class="lead" style="margin-top:20px">Edge-grain and end-grain construction from solid wood and solid wood panel. Juice grooves, handles, finger grips, chamfers and edge profiles on request.</p>
           <ul class="chips">
-            <li>Cutting boards</li><li>End-grain butcher blocks</li><li>Serving &amp; charcuterie boards</li><li>Board sets with stand</li><li>Steel + wood double-sided boards</li><li>Trivets</li><li>Desk organisers</li><li>Custom designs</li>
+            <li>Cutting boards</li><li>End-grain butcher blocks</li><li>Serving &amp; charcuterie boards</li><li>Board sets with stand</li><li>Steel + wood double-sided boards</li><li>Trivets</li><li>Desk organisers</li><li>Wooden boxes</li><li>Display stands</li><li>Handles, lids and bases</li><li>Custom designs</li>
           </ul>
           <ul class="chips">
-            <li>Walnut</li><li>Oak</li><li>Other hardwoods on request</li><li>Raw (unoiled) or to your spec</li>
+            <li>Beech</li><li>Walnut</li><li>Oak</li><li>Other hardwoods on request</li><li>Raw (unoiled) or to your spec</li>
           </ul>
           <p class="form-note" style="margin-top:14px">Colour names on our retail products (e.g. "walnut-tone") describe the finish colour. On every wholesale quotation we state the exact wood species.</p>
         </div>
@@ -158,25 +158,36 @@
         <div>
           <p class="eyebrow">Request a quote</p>
           <h2>Tell us what you need.</h2>
-          <p class="lead" style="margin-top:20px">Fill in the form and your email app will open a ready-made message for you to send. Or write to us directly at <a href="mailto:info@maccif.com">info@maccif.com</a>.</p>
+          <p class="lead" style="margin-top:20px">Fill in the form and send it by WhatsApp or email. Leave anything you are not sure about blank and we will work it out with you.</p>
+          <ul class="contact"><li><span>WhatsApp</span><a href="https://wa.me/905054732655?text=Hello%2C%20I%27m%20writing%20about%20a%20wholesale%20%2F%20custom%20order." target="_blank" rel="noopener">+90 505 473 26 55</a></li><li><span>Email</span><a href="mailto:info@maccif.com">info@maccif.com</a></li></ul>
           <div style="margin-top:32px">
             <details><summary>Can you make our own design?</summary><p>Yes. Send drawings, dimensions or reference photos and we will confirm feasibility and price.</p></details>
             <details><summary>Do you ship internationally?</summary><p>We work EXW or deliver to your forwarder in Turkey; your forwarder handles international transport and customs clearance.</p></details>
             <details><summary>Which finish do you use?</summary><p>Boards can be supplied raw (unoiled) or finished to your specification.</p></details>
           </div>
         </div>
-        <form class="quote" id="quote-form" novalidate>
+        <form class="quote" id="quote-form" data-page="Wholesale (EN)" novalidate>
           <label>Name<input name="name" autocomplete="name" required></label>
           <label>Company<input name="company" autocomplete="organization"></label>
           <label>Email<input name="email" type="email" autocomplete="email" required></label>
           <label>Country<input name="country" autocomplete="country-name"></label>
-          <label>Product<select name="product"><option>Cutting board</option><option>End-grain butcher block</option><option>Serving / charcuterie board</option><option>Board set with stand</option><option>Steel + wood double-sided board</option><option>Desk organiser</option><option>Custom design</option></select></label>
+          <label>Product<select name="product"><option>Cutting board</option><option>End-grain butcher block</option><option>Serving / charcuterie board</option><option>Board set with stand</option><option>Steel + wood double-sided board</option><option>Desk organiser</option><option>Box</option><option>Display stand</option><option>Wooden part for my product</option><option>Custom design</option></select></label>
           <label>Quantity<input name="qty" inputmode="numeric" placeholder="e.g. 100"></label>
-          <label>Wood<select name="wood"><option>Walnut</option><option>Oak</option><option>Not sure yet</option></select></label>
+          <label>Wood<select name="wood"><option>Not sure yet</option><option>Beech</option><option>Walnut</option><option>Oak</option><option>Other</option></select></label>
           <label>Logo engraving<select name="logo"><option>Yes</option><option>No</option></select></label>
           <label class="full">Dimensions<input name="size" placeholder="e.g. 40 x 30 x 4 cm"></label>
           <label class="full">Message<textarea name="msg" placeholder="Design details, packaging, target date, delivery terms"></textarea></label>
-          <div class="full"><button class="btn btn-ink" type="submit">Prepare email</button><p class="form-note">Your details are only used in this email; nothing is stored on this site.</p></div>
+          <label class="full">How did you find us? (optional)<select name="source"><option value="">Select</option><option>Google search</option><option>Google ad</option><option>AI assistant (ChatGPT, Gemini etc.)</option><option>Instagram / TikTok</option><option>Referral</option><option>Other</option></select></label>
+          <p class="full form-err" role="alert" hidden></p>
+          <div class="full form-actions">
+            <button class="btn btn-wa" type="submit" name="via" value="wa"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.500l1.300-4.200A8.500 8.500 0 1 1 8 19.400z"/><path d="M9 8.500c0 3.600 2.900 6.500 6.500 6.500l.5-1.800-2.200-1-1 1c-1-.5-1.900-1.400-2.400-2.400l1-1-1-2.300z"/></svg>Send by WhatsApp</button>
+            <button class="btn btn-ink" type="submit" name="via" value="mail">Send by email</button>
+          </div>
+          <div class="full form-after" hidden>
+            <p><b>Last step:</b> press Send in the window that opens. Nothing opened?</p>
+            <div class="form-actions"><a class="btn btn-soft" data-gmail target="_blank" rel="noopener">Open in Gmail</a><button class="btn btn-soft" type="button" data-copy>Copy the text</button></div>
+          </div>
+          <p class="full form-note">Nothing is stored on this site; your details only appear in the message you send.</p>
         </form>
       </div>
     </section>
@@ -197,14 +208,7 @@
     </div>
   </footer>
 
-  <script>
-    document.getElementById('quote-form').addEventListener('submit',function(e){
-      e.preventDefault();
-      var f=e.target, v=function(n){return (f.elements[n].value||'').trim();};
-      if(!v('name')||!v('email')){alert('Please fill in your name and email.');return;}
-      var body=['Name: '+v('name'),'Company: '+v('company'),'Email: '+v('email'),'Country: '+v('country'),'Product: '+v('product'),'Quantity: '+v('qty'),'Wood: '+v('wood'),'Logo engraving: '+v('logo'),'Dimensions: '+v('size'),'','Message:',v('msg')].join('\n');
-      location.href='mailto:info@maccif.com?subject='+encodeURIComponent('Wholesale enquiry'+(v('company')?' – '+v('company'):''))+'&body='+encodeURIComponent(body);
-    });
-  </script>
+  <a class="wa-float" href="https://wa.me/905054732655?text=Hello%2C%20I%27m%20writing%20about%20a%20wholesale%20%2F%20custom%20order." target="_blank" rel="noopener" aria-label="Message us on WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.500l1.300-4.200A8.500 8.500 0 1 1 8 19.400z"/><path d="M9 8.500c0 3.600 2.900 6.500 6.500 6.500l.5-1.800-2.200-1-1 1c-1-.5-1.900-1.400-2.400-2.400l1-1-1-2.300z"/></svg><span>WhatsApp</span></a>
+  <script src="/assets/b2b.js?v=20261231" defer></script>
 </body>
 </html>
