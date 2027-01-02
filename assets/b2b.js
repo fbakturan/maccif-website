@@ -1,3 +1,23 @@
+/* Reklamdan gelen ziyaretçi: çerez ve takip kodu yok. Adresteki reklam işaretine bakılır,
+   ziyaretçinin kendi göndereceği mesaja görünür bir "Google reklamı" notu eklenir. */
+(function(){
+  var q=new URLSearchParams(location.search), K='kaynak', V='google-reklam';
+  if(!(q.has('gclid')||q.has('gbraid')||q.has('wbraid')||q.get(K)===V)) return;
+  var EN=document.documentElement.lang==='en', not=EN?'(via Google ad)':'(Google reklamından ulaştım)';
+  Array.prototype.forEach.call(document.querySelectorAll('a[href]'),function(a){
+    var u; try{u=new URL(a.href);}catch(e){return;}
+    if(u.hostname==='wa.me'){
+      a.href=u.origin+u.pathname+'?text='+encodeURIComponent((u.searchParams.get('text')||'')+' '+not);
+    }else if(u.protocol==='mailto:'&&!u.search){
+      a.href=u.href+'?subject='+encodeURIComponent((EN?'Wholesale enquiry ':'Toptan talep ')+not);
+    }else if(u.origin===location.origin&&u.pathname!==location.pathname&&/^\/(toptan|en)\//.test(u.pathname)){
+      u.searchParams.set(K,V); a.href=u.href;
+    }
+  });
+  var s=document.querySelector('form.quote select[name=kaynak],form.quote select[name=source]');
+  if(s) Array.prototype.forEach.call(s.options,function(o){if(/Google (reklamı|ad)/i.test(o.text)) s.value=o.value;});
+})();
+
 /* Teklif formu: bilgiler sunucuya gitmez; WhatsApp ya da e-posta mesajı hazırlanır. */
 (function(){
   var f=document.querySelector('form.quote'); if(!f) return;
